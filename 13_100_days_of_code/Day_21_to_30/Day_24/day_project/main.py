@@ -19,5 +19,3 @@ for name in name_list:
         
         with open (f'{TO_SEND}/letter_for_{name}.txt', mode='a') as file:
             file.write(final_doc)
-
-

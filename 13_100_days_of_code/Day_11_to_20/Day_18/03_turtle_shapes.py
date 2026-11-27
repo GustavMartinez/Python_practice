@@ -4,6 +4,9 @@ import random
 
 ramon = Turtle()
 ramon.shape("turtle")
+ramon.penup()
+ramon.goto(-75, 200)
+ramon.pendown()
 
 colors = ["dark violet", "maroon", "aquamarine", "green", 'red']
 

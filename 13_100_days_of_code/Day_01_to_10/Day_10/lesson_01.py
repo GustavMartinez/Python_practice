@@ -20,7 +20,7 @@ print(nombre)
 
 
 
-# New version:
+# New version: 
 
 def format_name_2(f_name, l_name):
 

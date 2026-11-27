@@ -8,7 +8,7 @@ import turtle as t
 
 tom = t.Turtle()
 ventana = t.Screen()
-ventana.screensize(300, 300)
+ventana.setup(width=500, height= 500)
 
 
 

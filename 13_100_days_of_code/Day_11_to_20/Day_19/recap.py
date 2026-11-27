@@ -6,7 +6,7 @@ is_race_on = False
 screen = t.Screen()
 screen.setup(height=400, width=500)
 user_bet = screen.textinput(title="Make your bet", prompt="Which turtle will win the race? Enter a color: ")
-colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple']
+colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple', 'black', 'brown']
 all_turtles = []
 
 
